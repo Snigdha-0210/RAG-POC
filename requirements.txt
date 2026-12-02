@@ -1,15 +1,17 @@
-# Core Ingestion & Embeddings
+# Core RAG POC Pipeline (Ingestion, TF-IDF Retrieval & Groq LLM)
 langchain-community>=0.4.2
+langchain-core>=1.8.5
 langchain-text-splitters>=1.2.0
+langchain-groq>=1.2.1
 pypdf>=7.2.0
-chromadb>=1.5.9
-onnxruntime>=1.32.0
+scikit-learn>=1.9.1
+python-dotenv>=1.2.4
 
-# Extended RAG Pipeline Stack (Vector Store, Embeddings, LLM & UI)
+# Extended Stack (Semantic Embeddings, Vector Store & UI)
 langchain>=1.5.2
 langchain-chroma>=1.2.0
 langchain-huggingface>=1.3.0
-langchain-groq>=1.2.1
+chromadb>=1.5.9
 sentence-transformers>=6.3.0
-python-dotenv>=1.2.4
+onnxruntime>=1.32.0
 streamlit>=1.68.0
