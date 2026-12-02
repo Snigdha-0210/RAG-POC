@@ -5,6 +5,7 @@
 [![LangChain](https://img.shields.io/badge/LangChain-1.x-1C3C3C?logo=langchain&logoColor=white)](https://www.langchain.com/)
 [![Scikit-learn](https://img.shields.io/badge/Retrieval-TF--IDF%20Cosine-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![Groq](https://img.shields.io/badge/LLM-Groq%20API-F55036)](https://groq.com/)
+[![Technical Report](https://img.shields.io/badge/Report-PDF-D93025?logo=adobeacrobatreader&logoColor=white)](RAG_POC_Report.pdf)
 
 A hands-on **Retrieval-Augmented Generation (RAG) Proof of Concept** for PDF-based question answering. Built with **LangChain**, **PyPDF**, **Scikit-learn (TF-IDF + cosine similarity)**, and **Groq (`openai/gpt-oss-20b`)**, with strict grounding instructions to reduce hallucinations and abstain on out-of-scope queries.
 
@@ -21,6 +22,7 @@ A hands-on **Retrieval-Augmented Generation (RAG) Proof of Concept** for PDF-bas
 - [Repository Structure](#repository-structure)
 - [Tech Stack](#tech-stack)
 - [Preliminary Evaluation](#preliminary-evaluation)
+- [Technical Report (PDF)](#technical-report-pdf)
 - [Getting Started](#getting-started)
 - [POC Roadmap](#poc-roadmap)
 - [License](#license)
@@ -174,6 +176,20 @@ Tested on a small 6-question evaluation set (`chunk_size=800`, `chunk_overlap=12
 | *Who won the 2024 Olympics?* | Abstain (out of scope) | Pass — abstained |
 
 > See [RAG_POC_Report.pdf](RAG_POC_Report.pdf) for full implementation details, observations, and limitations.
+
+---
+
+## Technical Report (PDF)
+
+A formatted 5-page technical report documenting the full POC—Introduction, Problem Statement, Objectives, Technologies Used, System Architecture (with flowchart diagram), Implementation Details, Testing & Evaluation, Observations, Limitations, Conclusion, and Future Improvements—is included directly in the repository:
+
+- **View in GitHub:** [RAG_POC_Report.pdf](RAG_POC_Report.pdf)
+- **Direct Download (PDF):** [Download RAG_POC_Report.pdf](https://github.com/Snigdha-0210/RAG-POC/raw/main/RAG_POC_Report.pdf)
+
+| Document | Format | Description |
+| :--- | :--- | :--- |
+| [RAG_POC_Report.pdf](RAG_POC_Report.pdf) | PDF (5 pages) | Complete RAG POC Technical Report & Architecture Diagram |
+| [POC_NOTES.md](POC_NOTES.md) | Markdown | Development notes, environment findings & baseline decisions |
 
 ---
 
